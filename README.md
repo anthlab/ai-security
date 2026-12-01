@@ -7,6 +7,7 @@ Repositorio de formación en seguridad de sistemas de inteligencia artificial. A
 | Documento | Contenido |
 |---|---|
 | [Fundamentos de IA](apuntes/fundamentos-ia.md) | AI, ML, ciclo de vida, sobreajuste, monitorización y agentes. |
+| [Machine Learning](apuntes/machine-learning.md) | Algoritmos, tipos de aprendizaje y ejemplos de seguridad. |
 | [Glosario](glosario.md) | Vocabulario técnico y definiciones. |
 | [Preguntas de repaso](repaso.md) | Preguntas y casos con soluciones desplegables. |
 
