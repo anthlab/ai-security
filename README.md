@@ -1,37 +1,23 @@
 # AI Security
 
-Repositorio dedicado a la formación en seguridad de sistemas de inteligencia artificial, con apuntes técnicos, investigaciones y laboratorios prácticos.
+Repositorio de formación en seguridad de sistemas de inteligencia artificial. Apuntes en español con terminología técnica en inglés, ejemplos de ciberseguridad y ejercicios de repaso.
 
-## Objetivos
+## Material de estudio
 
-- Comprender AI, Machine Learning, Deep Learning y Large Language Models (LLM).
-- Estudiar vulnerabilidades de aplicaciones y agentes de IA.
-- Conocer los riesgos descritos por OWASP GenAI Security Project.
-- Practicar la evaluación, protección y monitorización de sistemas de IA en entornos autorizados.
+| Documento | Contenido |
+|---|---|
+| [Fundamentos de IA](apuntes/fundamentos-ia.md) | AI, ML, ciclo de vida, sobreajuste, monitorización y agentes. |
+| [Glosario](glosario.md) | Vocabulario técnico y definiciones. |
+| [Preguntas de repaso](repaso.md) | Preguntas y casos con soluciones desplegables. |
 
 ## Formación
 
-### TryHackMe — AI Security
+Actualmente: TryHackMe — [The Building Blocks of AI](https://tryhackme.com/room/aimlsecuritythreats).
 
-| Sala | Estado | Apuntes |
-|---|---|---|
-| The Building Blocks of AI | En curso | [Tasks 1–3](tryhackme/ai-security/01-building-blocks-of-ai/README.md) |
-
-## Metodología
-
-Estudiar la teoría, resolver ejercicios, relacionar los conceptos con casos de ciberseguridad, comprobar los conocimientos mediante preguntas de repaso y documentar lo aprendido.
-
-Los apuntes están redactados en español, conservando la terminología técnica en inglés. Los ejemplos y ampliaciones se distinguen del contenido del curso.
-
-## Laboratorios e investigación
-
-Se incorporarán conforme avance la formación.
+Los apuntes se organizan por conceptos, no por tareas del curso. Se ampliarán conforme avance el estudio. Las ampliaciones y ejemplos propios se distinguen del contenido del curso.
 
 ## Recursos
 
 - [TryHackMe](https://tryhackme.com/)
 - [OWASP GenAI Security Project](https://genai.owasp.org/)
-
-## Portfolio
-
-[anthlab.github.io](https://anthlab.github.io)
+- [Portfolio](https://anthlab.github.io)
