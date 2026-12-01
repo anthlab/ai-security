@@ -22,5 +22,24 @@
 | Flag | Código de reto | Evidencia de haber resuelto un ejercicio. |
 | Prompt Injection | Inyección de instrucciones | Manipulación del comportamiento previsto mediante instrucciones en entradas o datos. |
 | Data Poisoning | Envenenamiento de datos | Manipulación de datos para perjudicar el aprendizaje de un modelo. |
+| Algorithm | Algoritmo | Método matemático o computacional para aprender patrones. |
+| Model | Modelo | Resultado del entrenamiento utilizado para generar predicciones o decisiones. |
+| Decision Process | Proceso de decisión | Procedimiento para obtener una predicción a partir de entradas. |
+| Error Function / Loss Function | Función de error o pérdida | Cuantifica el error u objetivo que se desea minimizar. |
+| Model Optimisation | Optimización del modelo | Ajuste para mejorar el objetivo de aprendizaje. |
+| Labelled Data | Datos etiquetados | Ejemplos con una respuesta objetivo asociada. |
+| Unlabelled Data | Datos sin etiquetar | Ejemplos sin respuesta objetivo asociada. |
+| Supervised Learning | Aprendizaje supervisado | Aprendizaje a partir de ejemplos etiquetados. |
+| Unsupervised Learning | Aprendizaje no supervisado | Descubrimiento de patrones sin etiquetas. |
+| Semi-supervised Learning | Aprendizaje semisupervisado | Aprendizaje que combina datos etiquetados y no etiquetados. |
+| Reinforcement Learning | Aprendizaje por refuerzo | Aprendizaje de estrategias mediante acciones y recompensas. |
+| Classification | Clasificación | Predicción de una categoría. |
+| Regression | Regresión | Predicción de un valor numérico. |
+| Clustering | Agrupamiento | Agrupación de ejemplos según sus similitudes. |
+| Anomaly Detection | Detección de anomalías | Identificación de observaciones atípicas. |
+| Reward | Recompensa | Señal que valora el resultado de una acción. |
+| Penalty | Penalización | Recompensa negativa o coste asociado a un resultado. |
+| Environment | Entorno | Sistema con el que interactúa un agente. |
+| Policy | Política | Estrategia que determina cómo selecciona acciones un agente. |
 
 Glosario acumulativo. Se ampliará conforme avance el estudio.
