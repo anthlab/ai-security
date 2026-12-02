@@ -41,3 +41,23 @@ Un detector obtiene un 99 % de aciertos en entrenamiento y un 55 % con datos nue
 
 ### Queremos predecir precios de viviendas con datos históricos y precios conocidos.
 <details><summary>Respuesta</summary>Supervised Learning, concretamente regresión si se predice un precio numérico.</details>
+
+## Redes neuronales y Deep Learning
+
+### ¿Qué diferencia existe entre la capa de entrada, las ocultas y la de salida?
+<details><summary>Respuesta</summary>La entrada recibe los datos representados numéricamente; las capas ocultas los transforman y la salida genera el resultado.</details>
+
+### ¿Qué es un peso y cuándo se modifica normalmente?
+<details><summary>Respuesta</summary>Es un parámetro que determina la influencia de una entrada en el cálculo de una neurona. Normalmente se ajusta durante el entrenamiento y se mantiene fijo durante la inferencia.</details>
+
+### ¿Qué es Deep Learning y necesita siempre datos etiquetados?
+<details><summary>Respuesta</summary>Es ML basado en redes neuronales profundas. La necesidad de etiquetas depende del método de aprendizaje.</details>
+
+### ¿Qué diferencia existe entre forward propagation y backpropagation?
+<details><summary>Respuesta</summary>La primera calcula resultados a través de las capas; la segunda calcula gradientes de la pérdida para facilitar el ajuste de parámetros durante el entrenamiento.</details>
+
+### ¿Qué se consiguió realmente con NEURON-1?
+<details><summary>Respuesta</summary>Simular manualmente las etapas de inferencia. No se entrenó una red neuronal, no se ajustaron pesos ni se descubrieron vulnerabilidades.</details>
+
+### Caso práctico: un correo solicita credenciales y amenaza con suspender una cuenta en 24 horas. ¿Cómo representarías las tres etapas?
+<details><summary>Respuesta</summary>Entrada: características observables del correo. Capas ocultas: representación simplificada de patrones de urgencia, suplantación e ingeniería social. Salida: probable phishing, pendiente de verificar con otras evidencias.</details>
