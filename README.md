@@ -9,6 +9,7 @@ Repositorio de formación en seguridad de sistemas de inteligencia artificial. A
 | [Fundamentos de IA](apuntes/fundamentos-ia.md) | AI, ML, ciclo de vida, sobreajuste, monitorización y agentes. |
 | [Machine Learning](apuntes/machine-learning.md) | Algoritmos, tipos de aprendizaje y ejemplos de seguridad. |
 | [Redes neuronales y Deep Learning](apuntes/deep-learning.md) | Arquitectura, pesos, inferencia y simulación NEURON-1. |
+| [Large Language Models](apuntes/llm.md) | Tokens, parámetros, preentrenamiento, Transformers, atención y RLHF. |
 | [Glosario](glosario.md) | Vocabulario técnico y definiciones. |
 | [Preguntas de repaso](repaso.md) | Preguntas y casos con soluciones desplegables. |
 
