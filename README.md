@@ -15,7 +15,7 @@ Repositorio de formación en seguridad de sistemas de inteligencia artificial. A
 
 ## Formación
 
-Actualmente: TryHackMe — [The Building Blocks of AI](https://tryhackme.com/room/aimlsecuritythreats).
+TryHackMe — [The Building Blocks of AI](https://tryhackme.com/room/aimlsecuritythreats): completada (8/8 tareas, 2 de diciembre de 2026).
 
 Los apuntes se organizan por conceptos, no por tareas del curso. Se ampliarán conforme avance el estudio. Las ampliaciones y ejemplos propios se distinguen del contenido del curso.
 
