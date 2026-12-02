@@ -61,3 +61,29 @@ Un detector obtiene un 99 % de aciertos en entrenamiento y un 55 % con datos nue
 
 ### Caso práctico: un correo solicita credenciales y amenaza con suspender una cuenta en 24 horas. ¿Cómo representarías las tres etapas?
 <details><summary>Respuesta</summary>Entrada: características observables del correo. Capas ocultas: representación simplificada de patrones de urgencia, suplantación e ingeniería social. Salida: probable phishing, pendiente de verificar con otras evidencias.</details>
+
+## Large Language Models
+
+### ¿Cómo genera texto un LLM autoregresivo?
+<details><summary>Respuesta</summary>Predice sucesivamente el siguiente token utilizando el contexto disponible.</details>
+
+### ¿Puede una palabra estar formada por varios tokens?
+<details><summary>Respuesta</summary>Sí. La división depende del tokenizador; un token puede representar una palabra, parte de ella o un símbolo.</details>
+
+### ¿Qué significa que un modelo tenga 4B parámetros?
+<details><summary>Respuesta</summary>Que contiene aproximadamente 4.000 millones de parámetros numéricos aprendidos, no caracteres ni tokens.</details>
+
+### ¿Cómo aprende un LLM durante el preentrenamiento autoregresivo?
+<details><summary>Respuesta</summary>Predice tokens, calcula la pérdida respecto a los objetivos del propio texto y ajusta los parámetros mediante gradientes y optimización.</details>
+
+### ¿Para qué sirve el mecanismo de atención de un Transformer?
+<details><summary>Respuesta</summary>Combina información de diferentes posiciones de la secuencia según relaciones calculadas a partir del contexto.</details>
+
+### ¿Qué diferencia existe entre un peso y una puntuación de atención?
+<details><summary>Respuesta</summary>El peso es un parámetro aprendido que normalmente permanece fijo durante la inferencia; la puntuación de atención depende de la entrada y se calcula al procesarla.</details>
+
+### ¿Qué es RLHF?
+<details><summary>Respuesta</summary>Una técnica de entrenamiento posterior que utiliza preferencias humanas para construir una señal de recompensa y optimizar el comportamiento del modelo.</details>
+
+### ¿RLHF garantiza la seguridad de una aplicación de IA?
+<details><summary>Respuesta</summary>No. Es necesario evaluar el comportamiento y aplicar controles externos como permisos mínimos y validación de acciones.</details>
