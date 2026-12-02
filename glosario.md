@@ -61,5 +61,24 @@
 | Model Backdoor | Puerta trasera del modelo | Comportamiento oculto activado bajo ciertas condiciones. |
 | Model Stealing | Robo de modelo | Obtención o reproducción no autorizada de un modelo. |
 | Model Tampering | Manipulación del modelo | Alteración no autorizada del modelo o sus parámetros. |
+| Large Language Model (LLM) | Gran modelo de lenguaje | Modelo de aprendizaje profundo entrenado para procesar lenguaje. |
+| Token | Unidad de representación | Unidad que puede representar texto completo o parcial, números o símbolos. |
+| Tokenisation | Tokenización | Conversión de una entrada en una secuencia de tokens. |
+| Tokenizer | Tokenizador | Componente que convierte entradas en tokens y sus identificadores. |
+| Context Window | Ventana de contexto | Límite de tokens disponibles en el contexto del modelo. |
+| Pre-training | Preentrenamiento | Fase inicial de aprendizaje a gran escala. |
+| Post-training | Entrenamiento posterior | Ajustes posteriores al preentrenamiento. |
+| Self-supervised Learning | Aprendizaje autosupervisado | Aprendizaje con señales objetivo obtenidas de los propios datos. |
+| Transformer | Transformer | Arquitectura neuronal basada en mecanismos de atención. |
+| Attention | Atención | Mecanismo que combina información de distintas posiciones de una secuencia. |
+| Attention Score | Puntuación de atención | Valor calculado para representar relaciones entre posiciones. |
+| RLHF | Aprendizaje por refuerzo con retroalimentación humana | Optimización del comportamiento mediante preferencias humanas. |
+| Human Feedback | Retroalimentación humana | Evaluaciones o preferencias proporcionadas por personas. |
+| Reward Model | Modelo de recompensa | Modelo que estima una señal de recompensa. |
+| Generative AI (GenAI) | IA generativa | Sistemas que generan contenido. |
+| Jailbreaking | Evasión de restricciones | Intento de eludir restricciones de comportamiento. |
+| Hallucination | Alucinación | Resultado incorrecto o no fundamentado. |
+| Sensitive Information Disclosure | Divulgación de información sensible | Exposición indebida de datos sensibles. |
+| Excessive Agency | Autonomía excesiva | Capacidades, permisos o autonomía mayores de los necesarios. |
 
 Glosario acumulativo. Se ampliará conforme avance el estudio.
