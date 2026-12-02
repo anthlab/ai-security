@@ -41,5 +41,25 @@
 | Penalty | Penalización | Recompensa negativa o coste asociado a un resultado. |
 | Environment | Entorno | Sistema con el que interactúa un agente. |
 | Policy | Política | Estrategia que determina cómo selecciona acciones un agente. |
+| Neural Network (NN) | Red neuronal | Modelo matemático compuesto por unidades conectadas. |
+| Artificial Neural Network (ANN) | Red neuronal artificial | Red computacional inspirada en neuronas biológicas. |
+| Deep Learning (DL) | Aprendizaje profundo | ML basado en redes neuronales con múltiples capas de procesamiento. |
+| Node / Neuron | Nodo / neurona | Unidad que transforma entradas en una salida. |
+| Synapse | Sinapsis | Conexión biológica; analogía de las conexiones artificiales. |
+| Input Layer | Capa de entrada | Recibe la representación numérica de los datos. |
+| Hidden Layer | Capa oculta | Transforma las representaciones intermedias. |
+| Output Layer | Capa de salida | Produce el resultado del modelo. |
+| Weight | Peso | Parámetro que determina la influencia de una entrada en un cálculo. |
+| Bias | Sesgo | Término aditivo del cálculo de una neurona. |
+| Parameter | Parámetro | Valor interno del modelo ajustable durante el entrenamiento. |
+| Feature Extraction | Extracción de características | Obtención de representaciones útiles a partir de datos. |
+| Raw Data | Datos sin procesar | Datos antes de su preparación. |
+| Activation Function | Función de activación | Transformación aplicada al resultado ponderado de una neurona. |
+| Forward Propagation | Propagación hacia delante | Cálculo de salidas a través de las capas. |
+| Backpropagation | Retropropagación | Cálculo de gradientes de la pérdida respecto a los parámetros. |
+| Adversarial Example | Ejemplo adversario | Entrada modificada para inducir una predicción errónea. |
+| Model Backdoor | Puerta trasera del modelo | Comportamiento oculto activado bajo ciertas condiciones. |
+| Model Stealing | Robo de modelo | Obtención o reproducción no autorizada de un modelo. |
+| Model Tampering | Manipulación del modelo | Alteración no autorizada del modelo o sus parámetros. |
 
 Glosario acumulativo. Se ampliará conforme avance el estudio.
